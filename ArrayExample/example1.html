@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+<script>
+const fruits = ["Banane", "Apple", "Strawberry", "Cherry"];
+let lengthFruits = fruits.length;
+fruits.push("Lemon");
+
+let text = "<ul>";
+fruits.forEach(myFunction);
+text += "</ul>";
+
+document.getElementById("demo1").innerHTML = fruits.join(" * ");
+
+document.getElementById("demo2").innerHTML = text;
+
+function myFunction(frui){
+     text += "<li>" + frui + "</li>"
+}
+</script>
+
+
+<script>
+    //The pop() method removes the last element from an array
+    const fruit2 = ["Banana", "Orange", "Apple", "Mango"];
+    fruit2.pop();
+
+
+    //The push() method adds a new element to an array (at the end)
+    fruit2.push("kiwi");
+    alert(fruit2);
+
+    //The shift() method removes the first array element and "shifts" all other elements to a lower index
+    fruit2.shift();
+    //The unshift() method adds new elements to the beginning of an array
+    fruit2.unshift("lemon");
+    alert(fruit2);
+</script>
+
+</body>
+</html>

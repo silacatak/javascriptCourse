@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="demo"></div>
+
+    <script>
+        const numbers = [23,4,,345,51,67,90];
+        let txt = "";
+        numbers.forEach(myFunction);
+        console.log(txt);
+
+        function myFunction(value){
+            txt += value + "<br>"; 
+        }
+      
+ //map(), her dizi öğesi üzerinde bir işlev gerçekleştirerek yeni bir dizi oluşturur.
+//flatMap() yeni dizi oluşturarak yapar.
+
+        const numbers1 = [45, 4, 9, 16, 25];
+        const numbers2 = numbers1.map(myFunction1);
+
+        document.getElementById("demo").innerHTML = numbers2;
+        function myFunction1(value, index, array) {
+        return value * 2;
+        }
+
+    </script>
+</body>
+</html>

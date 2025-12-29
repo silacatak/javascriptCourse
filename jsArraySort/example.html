@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+    <p id="demo4"></p>
+
+    <button onclick="myFunction()">Sorting an Array in Random Order</button>
+    <p id="demo5"></p>
+   
+    <p id="demo6"></p>
+
+    <script>
+         const fruits = ["Apple" , "Banana" , "strawberry" , "orange"];
+         fruits.sort();
+         document.getElementById("demo1").innerHTML = fruits;
+
+// tosort ile sort metodları arasında ki fark to sort orijinal diziye ellemeden yeni bir tane dizi üerinde işlem yapar sort ise orijinali bozar
+
+          const points = [12,4,54,100,2,8]
+          document.getElementById("demo2").innerHTML = points;
+          let pointss = points.toSorted();
+          document.getElementById("demo3").innerHTML = pointss; // sort ilk harflere bakarak devam eder 100 20 den büyüktür o yzüden
+ 
+          const number = [32,4,786,34,90,29]
+          number.sort(function(a,b) {return a-b}) // Sort Numerically
+          document.getElementById("demo4").innerHTML = number;
+
+          //Sorting an Array in Random Order
+          const sortNumber = [323,43,1,7,84]
+
+           document.getElementById("demo5").innerHTML = sortNumber;
+
+           function myFunction(){
+            sortNumber.sort(function() {return 0.5 -  Math.random()});
+
+            document.getElementById("demo5").innerHTML = sortNumber;
+           }
+
+            const cars = [
+            {type:"Volvo", year:2016},
+            {type:"Saab", year:2001},
+            {type:"BMW", year:2010},
+            {type:"Toyoto", year:2000}
+            ];
+             displayCars();
+
+            cars.sort(function(a,b){return a.year - b.year});
+            displayCars();
+
+            function displayCars(){
+                document.getElementById("demo6").innerHTML=
+                cars[0].type + " "+ cars[0].year + "<br>"+
+                cars[1].type + " "+ cars[1].year + "<br>"+
+                cars[2].type + " "+ cars[2].year + "<br>"
+               
+            }
+          
+    </script>
+</body>
+</html>

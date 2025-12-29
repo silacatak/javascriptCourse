@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+
+    <script>
+        const numbers = [1,34,2,5,8,45];
+        let firstLargeNumber = numbers.find(myFunction)
+        
+        document.getElementById(`demo`).innerText = " first number over 18 is " +firstLargeNumber;
+        document.getElementById("demo1").innerHTML = "First number over 18 has index " + numbers.findIndex(myFunction);
+
+        function myFunction(value,index,array){ //Fonksiyonun 3 argüman aldığını unutmayın:Öğe değeri ,Öğe dizini,Dizinin kendisi
+            return  value > 18;
+        }
+
+
+    </script>
+</body>
+</html>

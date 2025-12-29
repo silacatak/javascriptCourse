@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String Veri türleri</title>
+</head>
+<body>
+    <script>
+        var name = 'sıla';
+        console.log(name.length); // uzunluk
+
+        console.log(name.indexOf('l')) // metin içinde arama index numarasını verir
+        //  console.log(isim.search('l')) aynı sonuç.Eğer arattığımız şey yok ise -1 sonucu verir.
+
+        var  fullName = 'sıla çatak'
+        console.log(fullName.slice(5,10)); // Metninden Parça Almak
+     
+        console.log(fullName.replace('çatak', 'Çatak')); //Aranan metni istediğimiz metin ile değiştirmemize olanak sağlar.
+
+        console.log(fullName.toUpperCase());
+        console.log(fullName.toLowerCase());
+    
+        var proverb = "Darlıkta dirlik olmaz.";
+        console.log(proverb.concat('',"Anlamı: zor ve sıkıntılı dönemlerde birlik ve beraberlik sağlamanın zor olabileceğini belirtir"));
+
+        console.log(proverb[4]);
+        console.log(proverb.charAt(4)); //Belirtilen index numarasında yer alan karakteri verir.
+
+        console.log(proverb.charCodeAt(4)); //Belirtilen index numarasında yer alan karakterin Unicode değerini verir.
+
+        console.log(proverb.split(' '));
+        //Split metodu ile istenilen metin diziye çevrilebilir. Kullanılan parametre ile metnin nasıl parçalanacağı belirtilir.
+
+        console.log(proverb.includes(".")) // TRUE VEYA FALSE DEĞER DÖNER VA MI YOK MU ?
+
+        
+
+ 
+    </script>
+</body>
+</html>

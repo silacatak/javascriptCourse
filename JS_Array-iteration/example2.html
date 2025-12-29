@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="demo"></div>
+    <div id="demo1"></div>
+  
+    <p>Array.keys() is not supported in Internet Explorer.</p>
+    
+    <div id="demo2"></div>
+
+    <script>
+        //every() tüm dizi değerlerinin bir testi geçip geçmediğini kontrol eder.bir tanesi yanlışsa tümü gider
+        const numbers3 = [45, 4, 9, 16, 25];
+        let allOver18 = numbers3.every(myFunction);
+         console.log(allOver18);  
+        function myFunction(value, index, array) {
+        return value > 18; //All over 18 is false
+        }
+
+// some() bazı dizi değerlerinin testi geçip geçmediğine bakar
+        const numbers = [45, 4, 9, 16, 25];
+        let someOver18 = numbers.some(myFunction1);
+
+       console.log("Some over 18 is " + someOver18);
+
+        function myFunction1(value, index, array) {
+        return value > 18;
+        }
+
+//from()--The Array.from() method is not supported in Internet Explorer.
+        const myArr = Array.from("ABCDEFG");
+        document.getElementById("demo").innerHTML = myArr;
+
+
+//key()
+        const fruits = ["Banana", "Orange", "Apple", "Mango"];
+        const keys = fruits.keys();
+
+        let text = "";
+        for (let x of keys) {
+        text += x + "<br>" ;
+        }
+
+        document.getElementById("demo1").innerHTML = text;
+
+//... operator
+        const q1 = ["Jan", "Feb", "Mar"];
+        const q2 = ["Apr", "May", "Jun"];
+        const q3 = ["Jul", "Aug", "Sep"];
+        const q4 = ["Oct", "Nov", "May"];
+
+        const year = [...q1, ...q2, ...q3, ...q4];
+        document.getElementById("demo2").innerHTML = year;
+        </script>
+
+        
+    </script>
+</body>
+</html>
